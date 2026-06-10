@@ -1,0 +1,14 @@
+#box {
+    display: grid;
+    place-items: center;
+    background-color: black;
+    width: 200px;
+    height: 200px;
+    transition: background-color 0.5s ease;
+}
+
+#colorBox {
+    width: 150px;
+    margin: 20px;
+    
+}
